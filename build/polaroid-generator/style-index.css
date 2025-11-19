@@ -1,0 +1,71 @@
+/*!**********************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/polaroid-generator/style.scss ***!
+  \**********************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.wp-block-create-block-polaroid-generator .polaroids {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 10px;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid::before {
+  content: "";
+  display: block;
+  position: absolute;
+  height: 2rem;
+  width: 7rem;
+  z-index: 1;
+  top: -0.7rem;
+  left: 50%;
+  margin: auto auto auto -3.5rem;
+  transform: rotate(4deg);
+  background: rgba(255, 255, 235, 0.8);
+  box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.3), 0 0 4rem rgba(255, 255, 235, 0.5) inset;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid {
+  border: solid 1px #000;
+  border-radius: 2px;
+  padding: 10px;
+  margin: 12px;
+  box-sizing: content-box;
+  width: 200px;
+  height: 200px;
+  overflow: visible;
+  position: relative;
+  background-color: white;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid .loader {
+  margin: 75px auto;
+  border: 3px solid white;
+  border-top: 3px solid black;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid img {
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid img.loaded {
+  opacity: 0.8;
+}
+.wp-block-create-block-polaroid-generator .polaroids .polaroid img.loaded:hover {
+  opacity: 1;
+  transform: scale(1.02);
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/*# sourceMappingURL=style-index.css.map*/

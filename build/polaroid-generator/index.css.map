@@ -1,0 +1,1 @@
+{"version":3,"file":"polaroid-generator/index.css","mappings":";;;AAIG;EACC;AAHJ,C","sources":["webpack://polaroid-generator/./src/polaroid-generator/editor.scss"],"sourcesContent":[".wp-block-create-block-polaroid-generator {\n\t\n\t.polaroids {\n\t\t.polaroid {\n\t\t\timg {\n\t\t\t\topacity: 1;\n\t\t\t}\n\t\t}\n\t}\t\n}"],"names":[],"sourceRoot":""}
